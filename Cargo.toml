@@ -1,0 +1,7 @@
+[package]
+name = "ara1303"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1303 · Explorador de História Local — descobre conexões e curiosidades de história local (família ARA 13xx)"
+
+[dependencies]
