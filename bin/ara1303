@@ -1,0 +1,4 @@
+#!/bin/sh
+ROOT="$(dirname "$0")/.."
+if [ -x "$ROOT/target/release/ara1303" ]; then exec "$ROOT/target/release/ara1303" "$@"; fi
+cd "$ROOT" && cargo run --release --quiet -- "$@"
