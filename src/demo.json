@@ -1,0 +1,135 @@
+{
+  "name": "Vila Aurora network (fictional)",
+  "from": "ana",
+  "to": "railway",
+  "nodes": [
+    {
+      "id": "ana",
+      "label": "Ana the Baker",
+      "kind": "person",
+      "year": 1905
+    },
+    {
+      "id": "mill",
+      "label": "Old Mill",
+      "kind": "place",
+      "year": 1892
+    },
+    {
+      "id": "flood",
+      "label": "Flood of 1912",
+      "kind": "event",
+      "year": 1912
+    },
+    {
+      "id": "union",
+      "label": "Railway Union",
+      "kind": "group",
+      "year": 1933
+    },
+    {
+      "id": "railway",
+      "label": "Rail Station",
+      "kind": "place",
+      "year": 1927
+    },
+    {
+      "id": "river",
+      "label": "River Trade",
+      "kind": "theme",
+      "year": 1748
+    },
+    {
+      "id": "chapel",
+      "label": "Riverside Chapel",
+      "kind": "place",
+      "year": 1748
+    },
+    {
+      "id": "market",
+      "label": "Market Square",
+      "kind": "place",
+      "year": 1910
+    },
+    {
+      "id": "library",
+      "label": "Town Library",
+      "kind": "place",
+      "year": 1962
+    },
+    {
+      "id": "teacher",
+      "label": "Teacher Marta",
+      "kind": "person",
+      "year": 1940
+    },
+    {
+      "id": "lighthouse",
+      "label": "Abandoned Lighthouse",
+      "kind": "place",
+      "year": 1880
+    }
+  ],
+  "edges": [
+    {
+      "a": "ana",
+      "b": "mill",
+      "relation": "worked at"
+    },
+    {
+      "a": "ana",
+      "b": "market",
+      "relation": "sold bread at"
+    },
+    {
+      "a": "mill",
+      "b": "flood",
+      "relation": "damaged by"
+    },
+    {
+      "a": "mill",
+      "b": "river",
+      "relation": "powered by"
+    },
+    {
+      "a": "river",
+      "b": "chapel",
+      "relation": "ferry to"
+    },
+    {
+      "a": "flood",
+      "b": "market",
+      "relation": "flooded"
+    },
+    {
+      "a": "market",
+      "b": "railway",
+      "relation": "goods to"
+    },
+    {
+      "a": "railway",
+      "b": "union",
+      "relation": "organised at"
+    },
+    {
+      "a": "union",
+      "b": "mill",
+      "relation": "struck at"
+    },
+    {
+      "a": "teacher",
+      "b": "library",
+      "relation": "founded"
+    },
+    {
+      "a": "library",
+      "b": "market",
+      "relation": "faces"
+    },
+    {
+      "a": "mill",
+      "b": "market",
+      "relation": "supplied"
+    }
+  ]
+}
